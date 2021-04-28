@@ -38,11 +38,11 @@ https://ovenapp.io/view/cNr1OqmrrV2axhFd2BSPT7ZWaogTax6s/
 ### 공통
  회원가입, 로그인(아웃), 회원정보 관리
 ### 일반 회원
- 공연 조회, 공연 검색, 찜하기, 공연예매, 찜 관리, 예매 관리  
- 상세 - 🚀[Wiki - 일반 회원 기능 정의](https://github.com/f-lab-edu/show-ticketing-service/wiki/%EC%9D%BC%EB%B0%98-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
+ 개요: 공연 조회, 공연 검색, 찜하기, 공연예매, 찜 관리, 예매 관리  
+ 상세: 🚀[Wiki - 일반 회원 기능 정의](https://github.com/f-lab-edu/show-ticketing-service/wiki/%EC%9D%BC%EB%B0%98-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
 ### 관리자 회원
- 공연 조회, 공연장 정보 관리, 공연 정보 관리  
- 상세 - 🚀[Wiki - 관리자 회원 기능 정의](https://github.com/f-lab-edu/show-ticketing-service/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
+ 개요: 공연 조회, 공연장 정보 관리, 공연 정보 관리  
+ 상세: 🚀[Wiki - 관리자 회원 기능 정의](https://github.com/f-lab-edu/show-ticketing-service/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%9A%8C%EC%9B%90-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
 
 <br>
 
