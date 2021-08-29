@@ -1,5 +1,5 @@
 
-![show_ticketing_service DB](https://user-images.githubusercontent.com/70831990/115989563-f9201080-a5f9-11eb-90d0-88529d059a28.png)
+![show-ticketing-service_ERD](https://user-images.githubusercontent.com/70831990/131242956-8f821905-ff1f-4ecb-bc20-3c71ff8b7abb.png)
 
 URL : https://aquerytool.com:443/aquerymain/index/?rurl=11939d04-9fd1-412d-b07d-b2750f85f8a1&  
 Password : 7u5247
